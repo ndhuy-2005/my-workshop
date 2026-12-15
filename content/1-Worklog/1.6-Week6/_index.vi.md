@@ -1,58 +1,35 @@
 ---
-title: "Worklog Tuần 6"
+title: "Nhật ký tuần 6"
 date: 2024-01-01
-weight: 1
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+
+### Mục tiêu tuần 6
+
+* Thiết lập AWS CLI profile/Region và hiểu cách xác nhận danh tính, quyền trước khi chạy lệnh.
+* Thực hành nhóm lệnh AWS CLI được tài liệu minh họa trên S3, SNS, IAM, VPC và EC2.
+* Tạo DynamoDB table, thao tác item/key và liên hệ thiết kế khóa với access pattern.
+* Hiểu mục đích cache in-memory và vai trò của ElastiCache for Valkey trong mô hình ứng dụng.
 
 
-### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+|---|---|---|---|---|
+| Thứ Hai | Lab AWS CLI: cài/kiểm tra phiên bản, cấu hình profile và Region theo hướng dẫn; xác nhận danh tính/quyền và tránh ghi credential vào file báo cáo. | 02/11/2026 | 02/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Ba | Thực hành lệnh AWS CLI trong tài liệu để liệt kê/kiểm tra tài nguyên S3, SNS, IAM, VPC, EC2; phân biệt lệnh chỉ đọc với lệnh tạo/sửa/xóa trước khi chạy. | 03/11/2026 | 03/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Tư | Lab DynamoDB: tạo table theo hướng dẫn, xác định partition/sort key nếu có, thêm/đọc/cập nhật item và ghi lại kết quả truy vấn. | 04/11/2026 | 04/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Năm | Phân tích access pattern của bài DynamoDB: truy vấn dựa trên key nào, kiểu dữ liệu nào được lưu; đối chiếu điểm khác với bảng và truy vấn quan hệ. | 05/11/2026 | 05/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Sáu | Học ElastiCache for Valkey; ghi lại ứng dụng dùng cache, luồng ứng dụng đọc/ghi cache theo hướng dẫn và checklist xóa tài nguyên sau lab. | 06/11/2026 | 06/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
+### Kết quả, thành tựu tuần 6
 
-### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
+* Mô tả được cách chọn CLI profile/Region, kiểm tra danh tính/quyền và phân biệt nhóm lệnh đọc với nhóm lệnh làm thay đổi tài nguyên.
+* Có bảng tóm tắt nhóm lệnh AWS CLI cho S3, SNS, IAM, VPC và EC2 cùng mục đích sử dụng.
+* Trình bày được cấu trúc table/item/key DynamoDB trong bài lab và giải thích cách access pattern chi phối thao tác đọc dữ liệu.
+* So sánh được truy vấn theo khóa của NoSQL với cách tiếp cận cơ sở dữ liệu quan hệ ở mức nội dung học.
+* Giải thích được cache giữ dữ liệu truy cập thường xuyên để phục vụ ứng dụng và nêu được bước cleanup tài nguyên ElastiCache cần kiểm tra.
 

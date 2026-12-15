@@ -1,57 +1,35 @@
 ---
 title: "Week 2 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+
+### Week 2 objectives
+
+* Distinguish IAM users, groups, policies, and roles; understand permission assignment and least privilege.
+* Describe a VPC layout from CIDR, subnets, and route tables through Internet/NAT gateways.
+* Recognize the role of security groups, network ACLs, VPC Resource Map, and VPC Flow Logs in network configuration and visibility.
+* Understand important EC2 launch choices and how to check connectivity for the selected operating system.
 
 
-### Week 2 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks to be carried out this week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+|---|---|---|---|---|
+| Monday | Study IAM users, groups, policies, and roles; make a brief comparison of each identity/permission object and how it receives permissions. Record the course example of least privilege. | 05/10/2026 | 05/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Tuesday | IAM lab: create a group/user as guided, attach a policy, check sign-in permissions, and practice role switching if supported. Record expected permissions and how to verify a change; do not save credentials. | 06/10/2026 | 06/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Wednesday | Study VPC and draw the CIDR, public/private subnets, route tables, Internet Gateway, and NAT Gateway. Mark the expected inbound/outbound traffic paths based on routes. | 07/10/2026 | 07/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thursday | VPC lab: create a VPC, subnet, Internet Gateway, route table, and security rules as documented; inspect the VPC Resource Map/Flow Logs if included. Note the configuration and connectivity checks. | 08/10/2026 | 08/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Friday | EC2 lab: select an AMI, instance type, key pair, subnet, and security group; launch Linux or Windows as guided and test its matching connection method. Record checks/errors and resource cleanup status. | 09/10/2026 | 09/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
+### Week 2 achievements
 
-### Week 2 Achievements:
+* Can distinguish users, groups, policies, and roles; describe how a group receives a policy, how to check permissions, and why access should be limited to the task.
+* Has a VPC diagram showing CIDR, subnets, route tables, and gateways, and can explain how routing determines direct Internet access versus NAT egress.
+* Can state the basic difference between security groups and network ACLs and explain the lab purpose of Resource Map/Flow Logs.
+* Can list the EC2 launch settings to review (AMI, instance type, network, key pair, security group) and select a suitable Linux/Windows connection method.
+* Can describe post-deployment checks for IAM permissions, the network path, EC2 connectivity, and resource cleanup.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...

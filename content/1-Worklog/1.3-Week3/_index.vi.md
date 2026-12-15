@@ -1,59 +1,35 @@
 ---
-title: "Worklog Tuần 3"
+title: "Nhật ký tuần 3"
 date: 2024-01-01
-weight: 1
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+
+### Mục tiêu tuần 3
+
+* Giải thích instance profile và luồng EC2 nhận quyền tạm thời để truy cập S3.
+* Nhận biết vai trò của CloudShell/Cloud9 trong việc thao tác AWS CLI theo hướng dẫn của khóa học.
+* Tạo và kiểm tra website tĩnh trên S3; hiểu mối liên hệ giữa bucket, object, quyền truy cập và cấu hình hosting.
+* Nắm các bước kiểm tra, phiên bản hóa/di chuyển object và dọn tài nguyên sau lab.
 
 
-### Mục tiêu tuần 3:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+|---|---|---|---|---|
+| Thứ Hai | Học instance profile và IAM role cho EC2; vẽ luồng yêu cầu thông tin xác thực tạm thời từ instance đến dịch vụ AWS, đối chiếu với access key dài hạn. | 12/10/2026 | 12/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Ba | Lab EC2–S3: chuẩn bị tài nguyên theo hướng dẫn, gắn role/instance profile, thử thao tác S3 được cấp phép và kiểm tra trường hợp không được cấp quyền; ghi lại bước dọn tài nguyên. | 13/10/2026 | 13/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Tư | Ôn hướng dẫn Cloud9/CloudShell; mở môi trường trình duyệt, kiểm tra phiên làm việc, Region và quyền AWS CLI bằng các thao tác chỉ đọc được tài liệu nêu. | 14/10/2026 | 14/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Năm | Lab S3: tạo bucket theo yêu cầu, tải nội dung mẫu, bật static website hosting và rà soát block public access/object permissions trước khi kiểm tra endpoint. | 15/10/2026 | 15/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Sáu | Kiểm tra website và xử lý các thiết lập truy cập theo hướng dẫn; tìm hiểu versioning, di chuyển/nhân bản object, lựa chọn CloudFront và xác nhận bước xóa bucket/object sau lab. | 16/10/2026 | 16/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
+### Kết quả, thành tựu tuần 3
 
-### Kết quả đạt được tuần 3:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
+* Trình bày được sự khác nhau giữa IAM role/instance profile cấp thông tin xác thực tạm thời và access key lưu lâu dài; xác định được quyền S3 cần thiết theo thao tác.
+* Mô tả được trình tự lab EC2–S3: gắn role, kiểm tra các hành động S3 được phép/bị từ chối và dọn tài nguyên.
+* Nêu được cách mở CloudShell/Cloud9 theo tài liệu, xác định Region và kiểm tra môi trường CLI mà không đưa bí mật vào ghi chép.
+* Lập được checklist S3 static website gồm bucket, object, hosting endpoint và các thiết lập quyền/block public access cần rà soát.
+* Giải thích được mục đích của versioning, thao tác di chuyển/nhân bản object và tùy chọn CloudFront; ghi lại kết quả kiểm tra website mẫu theo các bước lab.
 

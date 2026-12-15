@@ -1,4 +1,4 @@
----
+﻿---
 title: "Báo cáo thực tập"
 date: 2024-01-01
 weight: 1
@@ -7,25 +7,25 @@ chapter: false
 
 # Báo cáo thực tập
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** Nguyễn Văn A
+&emsp; **Họ và tên:** Nguyễn Đình Huy
 
-&emsp; **Số điện thoại:** 0989888999
+&emsp; **Số điện thoại:** 0908827314
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** 23110223@student.hcmute.edu.vn
 
-&emsp; **Trường:** Đại học Sư phạm Kỹ thuật TP.HCM
+&emsp; **Trường:** Đại học Công nghệ Kỹ thuật TP.HCM
 
 &emsp; **Ngành:** Công nghệ thông tin
 
-&emsp; **Lớp:** AWS082025
+&emsp; **Lớp:** 
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** Từ ngày 12/08/2025 đến ngày 12/11/2025
+&emsp; **Thời gian thực tập:** Từ ngày 1/10/2026 đến ngày 20/12/2026
 
-![Ảnh đại diện của bạn](/images/avatar.png)
+![Ảnh đại diện của bạn](/my-workshop/images/avatar.png)
 
 
 

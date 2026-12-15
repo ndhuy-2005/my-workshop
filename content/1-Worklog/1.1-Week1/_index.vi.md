@@ -1,59 +1,31 @@
 ---
-title: "Worklog Tuần 1"
+title: "Nhật ký tuần 1"
 date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+
+### Mục tiêu tuần 1
+
+* Phân biệt luồng đăng ký tài khoản AWS và xác định thông tin/các lựa chọn cần chuẩn bị trước khi tạo tài khoản.
+* Nắm các biện pháp bảo vệ tài khoản gốc, cách thiết lập MFA/passkey và lý do nên dùng danh tính quản trị riêng cho công việc thường ngày.
+* Hiểu cách AWS Budgets theo dõi chi phí hoặc mức sử dụng, cách đặt ngưỡng cảnh báo và cách tra cứu kênh hỗ trợ phù hợp.
 
 
-### Mục tiêu tuần 1:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Công việc trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+|---|---|---|---|---|
+| Thứ Năm | Học bài Creating Your First AWS Account; ghi lại các bước đăng ký, lựa chọn tài khoản Free/Paid và các điểm cần kiểm tra trước khi tiếp tục. Thực hành theo lab nếu môi trường cho phép, không chia sẻ thông tin đăng nhập. | 01/10/2026 | 01/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thứ Sáu | Học Managing Costs with AWS Budgets và Getting Help with AWS Support; rà soát bảo vệ root user, MFA/passkey, cảnh báo ngân sách và luồng tìm/truy cập hỗ trợ. Ghi chú các bước cấu hình hoặc mô phỏng theo lab, kèm điều kiện cần dọn/kiểm tra sau thực hành. | 02/10/2026 | 02/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
+### Kết quả, thành tựu tuần 1
 
-### Kết quả đạt được tuần 1:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+* Tóm tắt được trình tự đăng ký và phân biệt lựa chọn Free/Paid được tài liệu giới thiệu; biết không đưa mật khẩu, mã xác thực hay khóa truy cập vào báo cáo.
+* Lập được danh sách kiểm tra bảo vệ tài khoản gốc gồm MFA/passkey và cách tách việc quản trị khỏi thao tác thường ngày.
+* Phân biệt được mục tiêu của AWS Budget với theo dõi chi phí, xác định ngưỡng cảnh báo cần cấu hình và thông tin cần xem khi cảnh báo phát sinh.
+* Mô tả được cách tìm kênh hỗ trợ/yêu cầu hỗ trợ trong AWS Support; tóm tắt được quy trình tra cứu và gửi yêu cầu hỗ trợ.
 
 

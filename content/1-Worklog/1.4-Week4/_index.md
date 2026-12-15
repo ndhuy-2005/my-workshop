@@ -1,57 +1,35 @@
 ---
 title: "Week 4 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+
+### Week 4 objectives
+
+* Understand the network/security prerequisites for connecting an application to Amazon RDS, engine/instance choices, and backup/restore.
+* Deploy a sample application on Lightsail and recognize static IP, firewall, snapshots, alarms, and resource lifecycle.
+* Distinguish Lightsail instance deployment from Lightsail Containers, from image to release.
+* Record lab settings/results and check cleanup after practice.
 
 
-### Week 4 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks to be carried out this week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+|---|---|---|---|---|
+| Monday | RDS lab: prepare the VPC, security group, and DB subnet group; compare engine/instance choices and note what allows the application and database to communicate. | 19/10/2026 | 19/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Tuesday | RDS–EC2 lab: launch the database and application host as guided; check the endpoint/connection settings, then follow the backup and restore walkthrough. | 20/10/2026 | 20/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Wednesday | Lightsail lab: deploy WordPress or a sample instance, attach a static IP, and review firewall/database settings; record the access path and lab-required ports. | 21/10/2026 | 21/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thursday | Study/practice Lightsail snapshot, resizing/migration, alarm, and cleanup steps; note the purpose of each step and resources to remove. | 22/10/2026 | 22/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Friday | Lightsail Containers lab: deploy a public image, review building/pushing a custom image and releasing a version; compare with instance deployment. | 23/10/2026 | 23/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
+### Week 4 achievements
 
-### Week 4 Achievements:
+* Can list the RDS prerequisites (VPC, DB subnet group, security group, engine/instance) and describe the application-to-database connection path.
+* Can explain the purpose of RDS backup/restore and outline the connection checks in the guide.
+* Can outline Lightsail instance/WordPress deployment, static-IP attachment, and firewall review; recognize snapshots, alarms, and resize/migration actions.
+* Can compare the documented container-image deployment flow with the Lightsail instance deployment flow.
+* Has a post-lab checklist to inspect and clean up database, instance, IP, container, or other running resources.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...

@@ -1,57 +1,35 @@
 ---
 title: "Week 6 Worklog"
 date: 2024-01-01
-weight: 1
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+
+### Week 6 objectives
+
+* Set up an AWS CLI profile/Region and understand how to verify identity and permissions before commands.
+* Practice the AWS CLI command groups demonstrated for S3, SNS, IAM, VPC, and EC2.
+* Create a DynamoDB table, work with items/keys, and connect key design to access patterns.
+* Understand in-memory caching and the role of ElastiCache for Valkey in an application.
 
 
-### Week 6 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks to be carried out this week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+|---|---|---|---|---|
+| Monday | AWS CLI lab: install/check the version, configure a profile and Region as guided, and verify identity/permissions; do not place credentials in report files. | 02/11/2026 | 02/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Tuesday | Practice documented CLI commands to list/inspect S3, SNS, IAM, VPC, and EC2 resources; distinguish read-only commands from create/update/delete commands before execution. | 03/11/2026 | 03/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Wednesday | DynamoDB lab: create a table as guided, identify partition/sort keys if present, add/read/update items, and record query results. | 04/11/2026 | 04/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thursday | Analyze the DynamoDB exercise’s access patterns: which key supports each lookup and what data is stored; compare with relational tables/queries. | 05/11/2026 | 05/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Friday | Study ElastiCache for Valkey; note cache use cases, the application read/write flow described in the guide, and the post-lab resource deletion checklist. | 06/11/2026 | 06/11/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
+### Week 6 achievements
 
-### Week 6 Achievements:
+* Can describe selecting a CLI profile/Region, verifying identity/permissions, and distinguishing read commands from resource-changing commands.
+* Has notes summarizing AWS CLI command groups for S3, SNS, IAM, VPC, and EC2 and their purposes.
+* Can describe the DynamoDB table/item/key structure in the exercise and explain how an access pattern shapes data reads.
+* Can compare key-based NoSQL lookups with the relational database approach covered in study.
+* Can explain how a cache serves frequently accessed data to an application and identify ElastiCache cleanup checks.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...

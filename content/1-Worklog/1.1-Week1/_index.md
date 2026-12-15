@@ -5,53 +5,27 @@ weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+
+### Week 1 objectives
+
+* Distinguish the AWS account sign-up flow and identify the information and choices to review before creating an account.
+* Understand root-user protection, MFA/passkeys, and why a separate administrative identity is preferable for routine work.
+* Learn how AWS Budgets tracks cost or usage, how alert thresholds are set, and how to locate an appropriate support channel.
 
 
-### Week 1 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks to be carried out this week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+|---|---|---|---|---|
+| Thursday | Study Creating Your First AWS Account; record the sign-up steps, Free/Paid account choices, and checks to make before proceeding. Follow the lab if the environment allows, without sharing credentials. | 01/10/2026 | 01/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Friday | Study Managing Costs with AWS Budgets and Getting Help with AWS Support; review root-user protection, MFA/passkeys, budget alerts, and the support access/request flow. Note configuration or simulation steps performed in the lab and any follow-up checks. | 02/10/2026 | 02/10/2026 | [The First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+
+### Week 1 achievements
+
+* Can summarize the sign-up sequence and distinguish the Free/Paid choices introduced in the guide; knows not to place passwords, verification codes, or access keys in the report.
+* Can prepare an account-protection checklist covering root-user MFA/passkeys and separation of administrative access from routine work.
+* Can distinguish the purpose of AWS Budgets from general cost review, identify an alert threshold to configure, and state what to check when an alert arrives.
+* Can describe how to locate AWS Support channels and follow the support request flow presented in the learning material.
 
 
-### Week 1 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...

@@ -1,4 +1,4 @@
----
+﻿---
 title: "Internship Report"
 date: 2024-01-01
 weight: 1
@@ -13,25 +13,25 @@ chapter: false
 {{% /notice %}}
 
 ### Student Information:
-&emsp; **Full Name:** Nguyen Van A
+&emsp; **Full Name:** Nguyen Dinh Huy
 
-&emsp; **Phone Number:** 0989888999 
+&emsp; **Phone Number:** 0908827314 
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** 23110223@student.hcmute.edu.vn
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** Ho Chi Minh City University of Technology and Engineering (HCM-UTE)
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** AWS082025
+&emsp; **Class:** 
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 12/08/2025 to 12/11/2025
+&emsp; **Internship Duration:** From 1/10/2026 to 20/12/2026
 
-![Your profile picture](/images/avatar.png)
+![Your profile picture](/my-workshop/images/avatar.png)
 
 ### Report Content
 
@@ -42,3 +42,4 @@ chapter: false
 5.  [Workshop](5-Workshop/)
 6.  [Self-evaluation](6-Self-evaluation/)
 7.  [Sharing and Feedback](7-Feedback/)
+
