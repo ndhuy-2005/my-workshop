@@ -6,17 +6,13 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+This section lists and summarizes the technical blogs I co-authored and posted on [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) during the internship.
 
-This section will list and introduce the blogs you have posted to [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). For example:
+### [Blog 1 - AMAZON RDS MULTI-AZ VS. READ REPLICAS: HIGH AVAILABILITY VS. READ SCALING](3.1-blog1/)
+An architectural comparison of Amazon RDS Multi-AZ Deployments and Read Replicas, clarifying their replication mechanisms, failover behavior, query routing, backup offloading, hybrid production patterns, and cost trade-offs so teams do not choose the wrong setup.
 
-###  [Blog 1 - SESSION POLICIES IN AMAZON EKS POD IDENTITY](3.1-Blog1/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+### [Blog 2 - AUTOMATIC THUMBNAIL GENERATION WITH S3 EVENT NOTIFICATIONS AND AWS LAMBDA](3.2-blog2/)
+Sharing practical experience in decoupling image resizing from the main API flow using an event-driven architecture with Amazon S3 Event Notifications and AWS Lambda, along with key lessons on infinite loops, memory sizing, native dependencies, URL key decoding, DLQs, and CloudFront delivery.
 
-###  [Blog 2 - ...](3.2-Blog2/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
-
-###  [Blog 3 - ...](3.3-Blog3/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+### [Blog 3 - BUILDING A SERVERLESS WEB API WITH AWS LAMBDA, API GATEWAY, AND DYNAMODB](3.3-blog3/)
+A step-by-step guide to designing, building, and securing a Serverless Task Management REST API on AWS using Amazon API Gateway (HTTP API), AWS Lambda, and Amazon DynamoDB—covering HTTP API vs. REST API trade-offs, `Query` vs. `Scan`, cold-start mitigation, and observability.
