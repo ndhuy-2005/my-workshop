@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 ### Worklog overview
 
-The internship calendar runs from **1 October to 20 December 2026**. Week 1 is the partial calendar week of 1–4 October; weeks 2–12 follow Monday–Sunday calendar weeks. Weeks 1–8 cover the 24 AWS learning topics in the supplied course order, three topics per week. Weeks 9–12 have dates reserved for report-writing activities. The daily reference column uses the main learning site.
+The internship calendar runs from **1 October to 20 December 2026**. Week 1 is the partial calendar week of 1–4 October; weeks 2–12 follow Monday–Sunday calendar weeks. Weeks 1–8 cover the 24 AWS learning topics in the supplied course order, three topics per week. Weeks 9–12 cover the end-to-end design, implementation, testing, documentation, and submission of the **S3 Data Lifecycle Advisor with Amazon Bedrock** workshop project.
 
 ### Week 1: AWS account, budgets, and support (01/10/2026–02/10/2026)
 
@@ -58,19 +58,19 @@ The internship calendar runs from **1 October to 20 December 2026**. Week 1 is t
 
 [Open this week's detailed worklog](1.8-week8/)
 
-### Week 9: Report outline and evidence collection (23/11/2026–27/11/2026)
+### Week 9: Architecture, S3/IAM IaC, JSON schemas, and sample fixtures (23/11/2026–27/11/2026)
 
 [Open this week's detailed worklog](1.9-week9/)
 
-### Week 10: Drafting report sections (30/11/2026–04/12/2026)
+### Week 10: Glue/Athena analytics, ingestion Lambdas, and deterministic Rule Engine (30/11/2026–04/12/2026)
 
 [Open this week's detailed worklog](1.10-week10/)
 
-### Week 11: Figures, references, and revision (07/12/2026–11/12/2026)
+### Week 11: Amazon Bedrock, Step Functions, SNS reporting, observability, and QA (07/12/2026–11/12/2026)
 
 [Open this week's detailed worklog](1.11-week11/)
 
-### Week 12: Final review and submission preparation (14/12/2026–18/12/2026)
+### Week 12: Cost estimation, bilingual Workshop, demo video, clean-up, and submission (14/12/2026–18/12/2026)
 
 [Open this week's detailed worklog](1.12-week12/)
 

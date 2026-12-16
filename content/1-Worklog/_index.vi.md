@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 ### Tổng quan nhật ký
 
-Lịch thực tập kéo dài từ **01/10 đến 20/12/2026**. Tuần 1 là tuần lịch rút gọn từ 01–04/10; tuần 2–12 tính theo tuần thứ Hai–Chủ nhật. Tuần 1–8 bao quát 24 chủ đề AWS trong tài liệu theo đúng thứ tự, mỗi tuần ba chủ đề. Tuần 9–12 có sẵn ngày làm việc dành cho các hoạt động làm báo cáo. Nguồn của từng ngày sử dụng trang học tập chính.
+Lịch thực tập kéo dài từ **01/10 đến 20/12/2026**. Tuần 1 là tuần lịch rút gọn từ 01–04/10; tuần 2–12 tính theo tuần thứ Hai–Chủ nhật. Tuần 1–8 bao quát 24 chủ đề AWS trong tài liệu theo đúng thứ tự, mỗi tuần ba chủ đề. Tuần 9–12 tập trung thiết kế kiến trúc, triển khai hạ tầng, lập trình, kiểm thử, hoàn thiện tài liệu và nộp dự án workshop **S3 Data Lifecycle Advisor with Amazon Bedrock**.
 
 ### Tuần 1: Tài khoản AWS, ngân sách và hỗ trợ (01/10/2026–02/10/2026)
 
@@ -58,19 +58,19 @@ Lịch thực tập kéo dài từ **01/10 đến 20/12/2026**. Tuần 1 là tu�
 
 [Xem worklog chi tiết tuần này](1.8-week8/)
 
-### Tuần 9: Lập dàn ý và thu thập minh chứng (23/11/2026–27/11/2026)
+### Tuần 9: Kiến trúc, hạ tầng S3/IAM (IaC), JSON Schema và dữ liệu mẫu (23/11/2026–27/11/2026)
 
 [Xem worklog chi tiết tuần này](1.9-week9/)
 
-### Tuần 10: Soạn thảo các phần báo cáo (30/11/2026–04/12/2026)
+### Tuần 10: Phân tích Glue/Athena, Lambda đầu vào và Rule Engine deterministic (30/11/2026–04/12/2026)
 
 [Xem worklog chi tiết tuần này](1.10-week10/)
 
-### Tuần 11: Sơ đồ, tài liệu tham khảo và chỉnh sửa (07/12/2026–11/12/2026)
+### Tuần 11: Amazon Bedrock, Step Functions, báo cáo SNS, observability và QA (07/12/2026–11/12/2026)
 
 [Xem worklog chi tiết tuần này](1.11-week11/)
 
-### Tuần 12: Rà soát cuối và chuẩn bị nộp báo cáo (14/12/2026–18/12/2026)
+### Tuần 12: Dự toán chi phí, Workshop song ngữ, video demo, clean-up và nộp bài (14/12/2026–18/12/2026)
 
 [Xem worklog chi tiết tuần này](1.12-week12/)
 
