@@ -16,7 +16,7 @@ The traditional approach is to have the backend receive the image, compress it s
 
 To offload this heavy processing from the main request path, we adopted an **Event-Driven Architecture** on AWS. Below is the solution flow and practical lessons learned during implementation.
 
-![Architecture: Automatic Thumbnail Generation on S3 Upload](/images/3-BlogsPosted/s3-lambda-thumbnail-architecture.jpg)
+![Architecture: Automatic Thumbnail Generation on S3 Upload](/my-workshop/images/3-BlogsPosted/s3-lambda-thumbnail-architecture.jpg)
 
 ---
 

@@ -16,7 +16,7 @@ In web application development, building and operating a backend often involves 
 
 To address this, AWS provides the **Serverless Architecture** model—allowing developers to build and run applications without directly managing physical or virtual servers. In this article, we walk through combining **Amazon API Gateway**, **AWS Lambda**, and **Amazon DynamoDB** to build a simple Task Management REST API.
 
-![AWS Serverless Architecture Diagram](/images/3-BlogsPosted/serverless-api-gateway-lambda-dynamodb.jpg)
+![AWS Serverless Architecture Diagram](/my-workshop/images/3-BlogsPosted/serverless-api-gateway-lambda-dynamodb.jpg)
 
 ---
 

@@ -14,7 +14,7 @@ When deploying relational databases with Amazon RDS (MySQL, PostgreSQL, or Maria
 
 In practice, these two features solve completely different architectural problems. This article summarizes official AWS documentation to clarify their replication mechanisms, failover capabilities, and cost trade-offs. *(Note: This post focuses on architectural mechanisms from AWS documentation and does not include production benchmark numbers.)*
 
-![Amazon RDS Multi-AZ vs. Read Replicas](/images/3-BlogsPosted/rds-multi-az-vs-read-replicas.jpg)
+![Amazon RDS Multi-AZ vs. Read Replicas](/my-workshop/images/3-BlogsPosted/rds-multi-az-vs-read-replicas.jpg)
 
 ---
 

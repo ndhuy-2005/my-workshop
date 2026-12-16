@@ -14,7 +14,7 @@ Khi triển khai cơ sở dữ liệu quan hệ với Amazon RDS (MySQL, Postgre
 
 Trên thực tế, hai tính năng này giải quyết hai bài toán kiến trúc hoàn toàn khác nhau. Bài viết này tổng hợp từ tài liệu chính thức của AWS để làm rõ cơ chế sao chép dữ liệu, khả năng chuyển đổi dự phòng (failover) và bài toán chi phí của từng lựa chọn. *(Lưu ý: Bài viết tập trung phân tích cơ chế kiến trúc từ tài liệu AWS, chưa bao gồm số liệu benchmark trên môi trường production.)*
 
-![Amazon RDS Multi-AZ vs. Read Replicas](/images/3-BlogsPosted/rds-multi-az-vs-read-replicas.jpg)
+![Amazon RDS Multi-AZ vs. Read Replicas](/my-workshop/images/3-BlogsPosted/rds-multi-az-vs-read-replicas.jpg)
 
 ---
 

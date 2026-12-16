@@ -16,7 +16,7 @@ Cách làm truyền thống là để backend nhận ảnh, dùng thư viện n�
 
 Để tách biệt phần xử lý nặng này ra khỏi luồng chính, mình đã chuyển sang **kiến trúc hướng sự kiện (Event-Driven)** trên AWS. Dưới đây là luồng hoạt động và những lưu ý thực tế mình rút ra được:
 
-![Sơ đồ kiến trúc: Tự động tạo ảnh thumbnail khi upload lên S3](/images/3-BlogsPosted/s3-lambda-thumbnail-architecture.jpg)
+![Sơ đồ kiến trúc: Tự động tạo ảnh thumbnail khi upload lên S3](/my-workshop/images/3-BlogsPosted/s3-lambda-thumbnail-architecture.jpg)
 
 ---
 

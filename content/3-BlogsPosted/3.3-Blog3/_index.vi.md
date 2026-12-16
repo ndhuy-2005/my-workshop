@@ -16,7 +16,7 @@ Trong quá trình phát triển ứng dụng web, việc xây dựng và vận h
 
 Để giải quyết vấn đề này, AWS cung cấp mô hình **Serverless Architecture** – kiến trúc điện toán đám mây cho phép nhà phát triển xây dựng và vận hành ứng dụng mà không cần trực tiếp quản lý máy chủ vật lý hoặc máy chủ ảo. Trong bài viết này, chúng ta sẽ tìm hiểu cách kết hợp ba dịch vụ của AWS gồm **Amazon API Gateway**, **AWS Lambda** và **Amazon DynamoDB** để xây dựng một hệ thống REST API quản lý công việc đơn giản.
 
-![Sơ đồ kiến trúc AWS Serverless](/images/3-BlogsPosted/serverless-api-gateway-lambda-dynamodb.jpg)
+![Sơ đồ kiến trúc AWS Serverless](/my-workshop/images/3-BlogsPosted/serverless-api-gateway-lambda-dynamodb.jpg)
 
 ---
 
