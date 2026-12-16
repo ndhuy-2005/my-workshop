@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 ### Tổng quan nhật ký
 
-Lịch thực tập kéo dài từ **01/10 đến 20/12/2026**. Tuần 1 là tuần lịch rút gọn từ 01–04/10; tuần 2–12 tính theo tuần thứ Hai–Chủ nhật. Tuần 1–8 bao quát 24 chủ đề AWS trong tài liệu theo đúng thứ tự, mỗi tuần ba chủ đề. Tuần 9–12 tập trung thiết kế kiến trúc, triển khai hạ tầng, lập trình, kiểm thử, hoàn thiện tài liệu và nộp dự án workshop **S3 Data Lifecycle Advisor with Amazon Bedrock**.
+Lịch thực tập kéo dài từ **01/10/2026 đến 01/01/2027**. Tuần 1 là tuần lịch rút gọn từ 01–04/10; tuần 2–12 tính theo tuần thứ Hai–Chủ nhật. Tuần 1–8 bao quát 24 chủ đề AWS trong tài liệu theo đúng thứ tự, mỗi tuần ba chủ đề. Tuần 9–12 tập trung thiết kế kiến trúc, triển khai hạ tầng, lập trình, kiểm thử, hoàn thiện tài liệu và nộp dự án workshop **S3 Data Lifecycle Advisor with Amazon Bedrock**.
 
 ### Tuần 1: Tài khoản AWS, ngân sách và hỗ trợ (01/10/2026–02/10/2026)
 

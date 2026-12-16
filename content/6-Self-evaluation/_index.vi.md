@@ -8,9 +8,9 @@ pre: " <b> 6. </b> "
 
 ### 1. Nhìn lại hành trình thực tập & Các cột mốc đạt được
 
-Từ ngày **01/10/2026** đến **20/12/2026**, em đã hoàn thành kỳ thực tập **Workforce Bootcamp – First Cloud AI Journey (FCAJ)** tại **Công ty TNHH Amazon Web Services Việt Nam**. Trong 12 tuần làm việc có lộ trình rõ ràng, em đi từ việc hệ thống hóa nền tảng AWS (24 chủ đề cốt lõi trong Tuần 1–8) đến thiết kế kiến trúc, lập trình, kiểm thử và hoàn thiện tài liệu song ngữ cho dự án workshop **S3 Data Lifecycle Advisor with Amazon Bedrock** (Tuần 9–12).
+Từ ngày **01/10/2026** đến **01/01/2027**, em đã hoàn thành kỳ thực tập **Workforce Bootcamp – First Cloud AI Journey (FCAJ)** tại **Công ty TNHH Amazon Web Services Việt Nam**. Trong 12 tuần làm việc có lộ trình rõ ràng, em đi từ việc hệ thống hóa nền tảng AWS (24 chủ đề cốt lõi trong Tuần 1–8) đến thiết kế kiến trúc, lập trình, kiểm thử và hoàn thiện tài liệu song ngữ cho dự án workshop **S3 Data Lifecycle Advisor with Amazon Bedrock** (Tuần 9–12).
 
-Song song với dự án chính, em đã đồng biên soạn và đăng tải **3 bài blog kỹ thuật** trên cộng đồng AWS Study Group (Amazon RDS Multi-AZ vs. Read Replicas, Tạo thumbnail tự động bằng S3 Event Notifications & Lambda, và Xây dựng Serverless CRUD API), đồng thời tham gia **2 sự kiện kỹ thuật chuyên sâu** (*AWS Cloud and AI Day Hanoi – Watch Party: Ho Chi Minh City* và *FCAJ x FPTU: Cloud Mastery*).
+Song song với dự án chính, em đã đồng biên soạn và đăng tải **3 bài blog kỹ thuật** trên cộng đồng AWS Study Group (Amazon RDS Multi-AZ vs. Read Replicas, Tạo thumbnail tự động bằng S3 Event Notifications & Lambda, và Xây dựng Serverless CRUD API), đồng thời tích cực tham gia các sự kiện kỹ thuật và workshop cộng đồng AWS.
 
 ---
 
@@ -26,7 +26,7 @@ Thay vì đánh dấu chung chung, bảng dưới đây đánh giá khách quan 
 | 4 | **Tinh thần trách nhiệm & Chất lượng bàn giao** | **4.5 / 5** | Giữ vững kỷ luật kỹ thuật: không cấp bất kỳ quyền xóa/ghi đè S3 nào, đạt 100% pass trên bộ test unit/integration/security/failure (`pytest`), và đồng bộ tài liệu song ngữ (`en`/`vi`). |
 | 5 | **Kỷ luật & Tuân thủ quy trình** | **4.0 / 5** | Duy trì nhật ký công việc (Worklog) đều đặn suốt 12 tuần, tổ chức mã nguồn theo chuẩn, kiểm tra JSON Schema trước khi tích hợp và xây dựng script Clean-up tránh phát sinh phí AWS ngoài ý muốn. |
 | 6 | **Tư duy giải quyết vấn đề & Thiết kế** | **4.0 / 5** | Tránh được các lỗi kinh điển khi tách bạch `LastModifiedDate` (tuổi object) với Storage Class Analysis (tần suất truy cập), áp dụng ngưỡng 128 KiB cho Standard-IA và đặt Rule Engine deterministic kiểm soát đầu ra AI. |
-| 7 | **Giao tiếp & Kỹ năng viết tài liệu kỹ thuật** | **4.0 / 5** | Hoàn thiện đầy đủ Proposal, Workshop Lab Guides song ngữ, 3 bài blog trên AWS Study Group và 2 bài thu hoạch sự kiện có sơ đồ kiến trúc và bảng phân tích trade-off rõ ràng. |
+| 7 | **Giao tiếp & Kỹ năng viết tài liệu kỹ thuật** | **4.0 / 5** | Hoàn thiện đầy đủ Proposal, Workshop Lab Guides song ngữ, 3 bài blog trên AWS Study Group và các bài thu hoạch sự kiện có sơ đồ kiến trúc và bảng phân tích trade-off rõ ràng. |
 | 8 | **Hợp tác & Tác phong chuyên nghiệp** | **4.5 / 5** | Tôn trọng hợp đồng dữ liệu (`schemas/*.json`) giữa các module, tiếp thu nghiêm túc góp ý từ mentor và tích cực trao đổi cùng đồng đội trong các buổi workshop/event. |
 
 > **Đánh giá tổng thể: 4.3 / 5 (Hoàn thành tốt)**

@@ -8,7 +8,7 @@ pre: " <b> 1. </b> "
 
 ### Worklog overview
 
-The internship calendar runs from **1 October to 20 December 2026**. Week 1 is the partial calendar week of 1–4 October; weeks 2–12 follow Monday–Sunday calendar weeks. Weeks 1–8 cover the 24 AWS learning topics in the supplied course order, three topics per week. Weeks 9–12 cover the end-to-end design, implementation, testing, documentation, and submission of the **S3 Data Lifecycle Advisor with Amazon Bedrock** workshop project.
+The internship calendar runs from **1 October 2026 to 1 January 2027**. Week 1 is the partial calendar week of 1–4 October; weeks 2–12 follow Monday–Sunday calendar weeks. Weeks 1–8 cover the 24 AWS learning topics in the supplied course order, three topics per week. Weeks 9–12 cover the end-to-end design, implementation, testing, documentation, and submission of the **S3 Data Lifecycle Advisor with Amazon Bedrock** workshop project.
 
 ### Week 1: AWS account, budgets, and support (01/10/2026–02/10/2026)
 

@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là nhứng món quà và những khoảnh khắc rất tuyệt vời.
+Trong quá trình thực tập, em đã tham gia nhiều sự kiện kỹ thuật AWS; mỗi sự kiện đều là một trải nghiệm đáng nhớ mang lại nhiều kiến thức mới, hay và bổ ích, cùng với những món quà và khoảnh khắc rất tuyệt vời.
 
 ### [Event 1](4.1-Event1/)
 &emsp;**Tên sự kiện:** AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City

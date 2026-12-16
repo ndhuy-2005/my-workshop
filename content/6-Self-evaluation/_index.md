@@ -8,9 +8,9 @@ pre: " <b> 6. </b> "
 
 ### 1. Internship Overview & Personal Milestones
 
-Between **October 1, 2026** and **December 20, 2026**, I completed the **Workforce Bootcamp – First Cloud AI Journey (FCAJ)** internship at **Amazon Web Services Vietnam Company Limited**. Over 12 structured weeks, I progressed from foundational AWS labs (24 core topics across Weeks 1–8) to architecting, implementing, testing, and documenting the **S3 Data Lifecycle Advisor with Amazon Bedrock** workshop project (Weeks 9–12).
+Between **October 1, 2026** and **January 1, 2027**, I completed the **Workforce Bootcamp – First Cloud AI Journey (FCAJ)** internship at **Amazon Web Services Vietnam Company Limited**. Over 12 structured weeks, I progressed from foundational AWS labs (24 core topics across Weeks 1–8) to architecting, implementing, testing, and documenting the **S3 Data Lifecycle Advisor with Amazon Bedrock** workshop project (Weeks 9–12).
 
-Along the way, I also co-authored and published **3 technical blogs** on AWS Study Group (Amazon RDS Multi-AZ vs. Read Replicas, S3 Event-Driven Thumbnail Generation, and Serverless CRUD APIs) and participated in **2 major technical events** (*AWS Cloud and AI Day Hanoi – Watch Party: Ho Chi Minh City* and *FCAJ x FPTU: Cloud Mastery*).
+Along the way, I also co-authored and published **3 technical blogs** on AWS Study Group (Amazon RDS Multi-AZ vs. Read Replicas, S3 Event-Driven Thumbnail Generation, and Serverless CRUD APIs) and actively participated in AWS technical events and community workshops.
 
 ---
 
@@ -26,7 +26,7 @@ Rather than a generic checklist, the matrix below evaluates my performance acros
 | 4 | **Accountability & Delivery Quality** | **4.5 / 5** | Maintained strict engineering guardrails: zero destructive S3 IAM permissions, 100% pass rate on unit/integration/security/failure tests (`pytest`), and synchronized bilingual (`en`/`vi`) deliverables. |
 | 5 | **Discipline & Process Hygiene** | **4.0 / 5** | Logged daily progress consistently across Weeks 1–12, followed clean repository organization, validated JSON schemas systematically, and enforced AWS resource clean-up scripts to avoid idle charges. |
 | 6 | **Problem-Solving & Architecture Judgment** | **4.0 / 5** | Avoided common cloud pitfalls by separating `LastModifiedDate` (age evidence) from Storage Class Analysis (access evidence), enforcing the 128 KiB Standard-IA floor, and gating AI explanations behind deterministic policy rules. |
-| 7 | **Communication & Technical Writing** | **4.0 / 5** | Produced structured bilingual documentation (Proposal, Workshop Lab Guides, 3 AWS Study Group blogs, and 2 event summaries) with clear architecture diagrams and trade-off tables. |
+| 7 | **Communication & Technical Writing** | **4.0 / 5** | Produced structured bilingual documentation (Proposal, Workshop Lab Guides, 3 AWS Study Group blogs, and event summaries) with clear architecture diagrams and trade-off tables. |
 | 8 | **Collaboration & Professional Conduct** | **4.5 / 5** | Respected clear module interfaces and data contracts (`schemas/*.json`), actively incorporated mentor feedback, and engaged constructively with peers during technical events and reviews. |
 
 > **Overall Self-Rating: 4.3 / 5 (Strong Performance)**
