@@ -26,7 +26,7 @@ During my internship, I participated in several AWS technical events. Each one w
 
 &emsp;**Date & Time:** 09:00 – 12:00, Saturday, December 12, 2026  
 
-&emsp;**Location:** Amazon Web Services Vietnam, 26th Floor, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City (Recording: [YouTube – AWS Study Group](https://youtu.be/rF9w6GLbyn8))  
+&emsp;**Location:** Amazon Web Services Vietnam, 26th Floor, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City 
 
 &emsp;**Role:** Attendee  
 

@@ -26,7 +26,7 @@ Trong quá trình thực tập, em đã tham gia nhiều sự kiện kỹ thuậ
 
 &emsp;**Thời gian:** 09:00 – 12:00, Thứ Bảy, ngày 12/12/2026
 
-&emsp;**Địa điểm:** Amazon Web Services Vietnam, Tầng 26, số 2 đường Hải Triều, phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh (Video ghi hình: [YouTube – AWS Study Group](https://youtu.be/rF9w6GLbyn8))
+&emsp;**Địa điểm:** Amazon Web Services Vietnam, Tầng 26, số 2 đường Hải Triều, phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh 
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự
 
