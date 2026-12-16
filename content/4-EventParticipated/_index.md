@@ -22,10 +22,12 @@ During my internship, I participated in two events. Each one was a memorable exp
 ---
 
 ### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+&emsp;**Event Name:** FCAJ x FPTU: Cloud Mastery  
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+&emsp;**Date & Time:** 09:00 – 12:00, Saturday, December 12, 2026  
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Location:** Amazon Web Services Vietnam, 26th Floor, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City (Recording: [YouTube – AWS Study Group](https://youtu.be/rF9w6GLbyn8))  
 
 &emsp;**Role:** Attendee  
+
+&emsp;**Summary:** Technical workshop co-hosted by First Cloud AI Journey (FCAJ) and FPT University covering Level 300–400 enterprise CloudOps on AWS across four sessions: Shift-Left Security & Safe Release (Snyk, LaunchDarkly), Build–Break–Heal Automation & Agentic Ops (Backstage, AWS FIS, Step Functions), Multi-Account Banking Networking (Transit Gateway, Inspection VPC, GWLB), and Enterprise High Availability (Static Stability, Health Check tuning).  

@@ -22,11 +22,13 @@ Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là
 
 
 ### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+&emsp;**Tên sự kiện:** FCAJ x FPTU: Cloud Mastery
 
-&emsp;**Thời gian:** 09:00 ngày 13/08/2025
+&emsp;**Thời gian:** 09:00 – 12:00, Thứ Bảy, ngày 12/12/2026
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+&emsp;**Địa điểm:** Amazon Web Services Vietnam, Tầng 26, số 2 đường Hải Triều, phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh (Video ghi hình: [YouTube – AWS Study Group](https://youtu.be/rF9w6GLbyn8))
 
-&emsp;**Vai trò trong sự kiện:** Người tham dự 
+&emsp;**Vai trò trong sự kiện:** Người tham dự
+
+&emsp;**Tóm tắt:** Workshop chuyên sâu do First Cloud AI Journey (FCAJ) phối hợp cùng Đại học FPT tổ chức về vận hành CloudOps cấp doanh nghiệp (Level 300–400) trên AWS qua 4 phiên: Bảo mật Shift-Left & Release an toàn (Snyk, LaunchDarkly), Tự động hóa Build–Break–Heal & Agentic Ops (Backstage, AWS FIS, Step Functions), Mạng Multi-Account ngành ngân hàng (Transit Gateway, Inspection VPC, GWLB) và Thiết kế High Availability thực chiến (Static Stability, tinh chỉnh Health Check).
 
