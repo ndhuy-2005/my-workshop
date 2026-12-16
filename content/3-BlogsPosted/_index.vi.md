@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Dưới đây là danh sách các bài blog kỹ thuật mà mình và nhóm đã biên soạn và đăng tải trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) trong kỳ thực tập.
+Dưới đây là danh sách các bài blog kỹ thuật mà em và nhóm đã biên soạn và đăng tải trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) trong kỳ thực tập.
 
 ### [Blog 1 - AMAZON RDS MULTI-AZ VS. READ REPLICAS: PHÂN BIỆT DỰ PHÒNG LỖI VÀ MỞ RỘNG ĐỌC](3.1-blog1/)
 Bài viết phân tích sự khác biệt giữa Amazon RDS Multi-AZ và Read Replicas về cơ chế sao chép dữ liệu, khả năng failover, định tuyến truy vấn đọc, tối ưu backup, mô hình kết hợp trên production và bài toán chi phí để tránh chọn sai kiến trúc cơ sở dữ liệu.

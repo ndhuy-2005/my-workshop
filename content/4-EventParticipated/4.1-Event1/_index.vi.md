@@ -95,17 +95,17 @@ pre: " <b> 4.1. </b> "
 Tham gia **AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City** tại văn phòng AWS Việt Nam là một trong những dấu ấn đáng nhớ nhất trong kỳ thực tập, mang lại cơ hội tiếp cận trực tiếp tầm nhìn từ lãnh đạo cấp cao của AWS song song với các bài toán production thực chiến của doanh nghiệp Việt Nam:
 
 #### Học hỏi từ diễn giả quốc tế và cộng đồng kỹ sư trong nước
-- Được lắng nghe **Dr. Werner Vogels** chia sẻ triết lý kỹ thuật 20 năm của AWS giúp mình có góc nhìn sâu sắc hơn về độ tin cậy và tư duy giải quyết vấn đề dưới ràng buộc thực tế.
+- Được lắng nghe **Dr. Werner Vogels** chia sẻ triết lý kỹ thuật 20 năm của AWS giúp em có góc nhìn sâu sắc hơn về độ tin cậy và tư duy giải quyết vấn đề dưới ràng buộc thực tế.
 - Các phiên Dev Chat từ đội ngũ **FCAJ** và các kỹ sư cloud tại Việt Nam (S3 Storage Classes, Multi-Agents for IaC, Bedrock Cost Control, Workload Identity) rất gần gũi và dễ áp dụng ngay.
 
 #### Tính thực tiễn cao với dự án đang triển khai
-- Các phiên chuyên sâu về **S3 Storage Classes (DEV204)**, **Bedrock Cost Control (DEV210)** và **Defence in Depth cho Agentic Workloads (AIM203)** trùng khớp trực tiếp với những bài toán kiến trúc nhóm mình đang giải quyết trong workshop cuối kỳ.
+- Các phiên chuyên sâu về **S3 Storage Classes (DEV204)**, **Bedrock Cost Control (DEV210)** và **Defence in Depth cho Agentic Workloads (AIM203)** trùng khớp trực tiếp với những bài toán kiến trúc nhóm em đang giải quyết trong workshop cuối kỳ.
 
 #### Kết nối và mở rộng góc nhìn nghề nghiệp
-- Trao đổi cùng các AWS Solutions Architects, anh chị FCAJ và kỹ sư từ các ngân hàng/doanh nghiệp lớn giúp mình thấy rõ bức tranh chuyển dịch từ AI thử nghiệm (PoC) sang hệ thống Agentic AI có quản trị chặt chẽ trên production tại Việt Nam.
+- Trao đổi cùng các AWS Solutions Architects, anh chị FCAJ và kỹ sư từ các ngân hàng/doanh nghiệp lớn giúp em thấy rõ bức tranh chuyển dịch từ AI thử nghiệm (PoC) sang hệ thống Agentic AI có quản trị chặt chẽ trên production tại Việt Nam.
 
 #### Một số hình ảnh khi tham gia sự kiện
 
 ![Ảnh check-in tại AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City](/my-workshop/images/4-EventParticipated/4.1-Event1/image.png)
 
-> Tổng thể, AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City đã kết nối rất tốt giữa tư duy kỹ thuật cloud nền tảng với các mô hình FinOps, Bảo mật và Agentic AI hiện đại, giúp mình hoàn thiện cả tư duy thiết kế lẫn kiến trúc cho dự án workshop thực tập.
+> Tổng thể, AWS Cloud and AI Day Hanoi - Watch Party: Ho Chi Minh City đã kết nối rất tốt giữa tư duy kỹ thuật cloud nền tảng với các mô hình FinOps, Bảo mật và Agentic AI hiện đại, giúp em hoàn thiện cả tư duy thiết kế lẫn kiến trúc cho dự án workshop thực tập.

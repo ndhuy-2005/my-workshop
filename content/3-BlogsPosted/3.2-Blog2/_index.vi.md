@@ -14,7 +14,7 @@ Khi làm các ứng dụng web có tính năng cho người dùng đăng bài ho
 
 Cách làm truyền thống là để backend nhận ảnh, dùng thư viện nén ảnh ngay trong luồng xử lý của API rồi mới lưu. Nhưng cách này dễ làm chậm thời gian phản hồi của API, thậm chí gây nghẽn RAM hoặc CPU của server nếu nhiều người cùng tải ảnh lên một lúc.
 
-Để tách biệt phần xử lý nặng này ra khỏi luồng chính, mình đã chuyển sang **kiến trúc hướng sự kiện (Event-Driven)** trên AWS. Dưới đây là luồng hoạt động và những lưu ý thực tế mình rút ra được:
+Để tách biệt phần xử lý nặng này ra khỏi luồng chính, em đã chuyển sang **kiến trúc hướng sự kiện (Event-Driven)** trên AWS. Dưới đây là luồng hoạt động và những lưu ý thực tế em rút ra được:
 
 ![Sơ đồ kiến trúc: Tự động tạo ảnh thumbnail khi upload lên S3](/my-workshop/images/3-BlogsPosted/s3-lambda-thumbnail-architecture.jpg)
 
@@ -22,7 +22,7 @@ Cách làm truyền thống là để backend nhận ảnh, dùng thư viện n�
 
 ### 1. Kiến trúc giải pháp
 
-Thay vì bắt backend làm mọi việc, mình để hệ thống tự động kích hoạt quy trình xử lý ngầm ngay khi có file mới xuất hiện trên lưu trữ đám mây:
+Thay vì bắt backend làm mọi việc, em để hệ thống tự động kích hoạt quy trình xử lý ngầm ngay khi có file mới xuất hiện trên lưu trữ đám mây:
 
 * **Amazon S3** đóng vai trò lưu trữ hai khu vực riêng biệt: nơi chứa ảnh gốc (`uploads/`) và nơi chứa ảnh đã thu nhỏ (`thumbnails/`). Khi triển khai thực tế, trình duyệt nên tải thẳng ảnh lên `uploads/` qua **S3 Presigned URL** để file dung lượng lớn không đi qua server Backend.
 * **S3 Event Notifications** hoạt động như một cảm biến, tự động phát hiện sự kiện `ObjectCreated` khi có file ảnh mới trong thư mục nguồn (nên kết hợp cả bộ lọc **Prefix** `uploads/` và **Suffix** như `.jpg`, `.png`, `.webp` để tránh kích hoạt nhầm với file không phải ảnh).

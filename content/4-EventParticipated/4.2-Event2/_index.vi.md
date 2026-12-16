@@ -87,7 +87,7 @@ pre: " <b> 4.2. </b> "
 
 ### Trải nghiệm trong event
 
-Tham gia **FCAJ x FPTU: Cloud Mastery** là trải nghiệm rất giá trị giúp mình chuyển đổi góc nhìn từ việc làm bài lab cá nhân sang tư duy vận hành hệ thống AWS thực tế tại doanh nghiệp:
+Tham gia **FCAJ x FPTU: Cloud Mastery** là trải nghiệm rất giá trị giúp em chuyển đổi góc nhìn từ việc làm bài lab cá nhân sang tư duy vận hành hệ thống AWS thực tế tại doanh nghiệp:
 
 #### Kiến thức chuyên sâu cấp độ 300–400
 - Các phiên chia sẻ không dừng ở khái niệm cơ bản mà đi thẳng vào những bài toán khó ngoài thực tế như mạng ngân hàng nhiều tài khoản, GWLB Appliance Mode, lỗi xám (gray failure) và Static Stability.
@@ -96,10 +96,10 @@ Tham gia **FCAJ x FPTU: Cloud Mastery** là trải nghiệm rất giá trị gi�
 - Hai phần tương tác *"Sống hay Sập"* và minigame *"Đánh Boss"* buộc người nghe phải tự phân tích kiến trúc ngay tại chỗ thay vì chỉ nghe slide thụ động.
 
 #### Định hướng rõ lộ trình rèn luyện CloudOps
-- Việc tổng hợp được danh sách công cụ và dịch vụ doanh nghiệp (**Snyk, LaunchDarkly, Backstage, AWS FIS, Transit Gateway, GWLB, ARC Zonal Shift, Resilience Hub**) tạo cho mình lộ trình tự thực hành rõ ràng sau kỳ thực tập.
+- Việc tổng hợp được danh sách công cụ và dịch vụ doanh nghiệp (**Snyk, LaunchDarkly, Backstage, AWS FIS, Transit Gateway, GWLB, ARC Zonal Shift, Resilience Hub**) tạo cho em lộ trình tự thực hành rõ ràng sau kỳ thực tập.
 
 #### Một số hình ảnh khi tham gia sự kiện
 
 ![Ảnh check-in tại FCAJ x FPTU: Cloud Mastery](/my-workshop/images/4-EventParticipated/4.2-Event2/image.png)
 
-> Tổng thể, **FCAJ x FPTU: Cloud Mastery** đã nâng tầm tư duy của mình từ việc dựng các bài lab đơn lẻ sang thiết kế và vận hành các hệ thống AWS an toàn, tự động hóa, đa tài khoản và có độ sẵn sàng cao thực chất.
+> Tổng thể, **FCAJ x FPTU: Cloud Mastery** đã nâng tầm tư duy của em từ việc dựng các bài lab đơn lẻ sang thiết kế và vận hành các hệ thống AWS an toàn, tự động hóa, đa tài khoản và có độ sẵn sàng cao thực chất.
