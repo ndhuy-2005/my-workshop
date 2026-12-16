@@ -1,111 +1,119 @@
 ---
 title: "Proposal"
-date: 2024-01-01
+date: 2026-12-16
 weight: 2
 chapter: false
 pre: " <b> 2. </b> "
 ---
-In this section, you need to summarize the contents of the workshop that you **plan** to conduct.
 
-# IoT Weather Platform for Lab Research
-## A Unified AWS Serverless Solution for Real-Time Weather Monitoring
+## 1. Problem Overview & Proposed Solution
 
-### 1. Executive Summary
-The IoT Weather Platform is designed for the ITea Lab team in Ho Chi Minh City to enhance weather data collection and analysis. It supports up to 5 weather stations, with potential scalability to 10-15, utilizing Raspberry Pi edge devices with ESP32 sensors to transmit data via MQTT. The platform leverages AWS Serverless services to deliver real-time monitoring, predictive analytics, and cost efficiency, with access restricted to 5 lab members via Amazon Cognito.
+### 1.1. Project Title
+- **English Title:** S3 Data Lifecycle Advisor with Amazon Bedrock
+- **Vietnamese Title:** Thiết kế hệ thống trợ lý tối ưu vòng đời dữ liệu trên Amazon S3
+- **Team:** `5ChangLinhNguLam`
+  - Trần Đào Quốc Huy — `23110230`
+  - Nguyễn Vũ Quân — `23110294`
+  - Lê Vĩnh Thụy — `23110337`
+  - Nguyễn Đình Huy — `23110223`
+  - Dương Minh Tâm — `23110311`
+- **Deployment Region:** `us-east-1` (US East — N. Virginia)
 
-### 2. Problem Statement
-### What’s the Problem?
-Current weather stations require manual data collection, becoming unmanageable with multiple units. There is no centralized system for real-time data or analytics, and third-party platforms are costly and overly complex.
+### 1.2. Proposed Solution
+**S3 Data Lifecycle Advisor** analyzes object metadata and access-pattern evidence across Amazon S3 buckets to recommend cost-effective Storage Classes and Lifecycle Policies under a strict **Human-in-the-loop** model:
+- **Data Collection & Analytics:** Combines **S3 Inventory** (scheduled object metadata), **S3 Storage Class Analysis** (CSV access-pattern exports), and **GetBucketLifecycleConfiguration** (existing rules), cataloged via **AWS Glue Data Catalog** and queried using **Amazon Athena**.
+- **Deterministic Safety (Rule Engine):** Technical constraints (`128 KiB` minimum object size, object age, minimum storage durations, **Object Lock / Legal Hold**, **noncurrent versions**, and rule conflict detection) are evaluated deterministically in **AWS Lambda**, orchestrated by **AWS Step Functions**.
+- **AI Explanation:** **Amazon Bedrock Runtime (`global.amazon.ergo-1.0`)** receives only aggregated summaries (never raw object bodies) to explain trade-offs, list caveats, and output schema-validated JSON.
+- **Reporting & Approval:** Reports are stored in a dedicated S3 Report Bucket and delivered via **Amazon SNS** for human review. The system **never automatically deletes objects or mutates production Lifecycle Configurations**.
 
-### The Solution
-The platform uses AWS IoT Core to ingest MQTT data, AWS Lambda and API Gateway for processing, Amazon S3 for storage (including a data lake), and AWS Glue Crawlers and ETL jobs to extract, transform, and load data from the S3 data lake to another S3 bucket for analysis. AWS Amplify with Next.js provides the web interface, and Amazon Cognito ensures secure access. Similar to Thingsboard and CoreIoT, users can register new devices and manage connections, though this platform operates on a smaller scale and is designed for private use. Key features include real-time dashboards, trend analysis, and low operational costs.
+## 2. Objectives & Project Scope
 
-### Benefits and Return on Investment
-The solution establishes a foundational resource for lab members to develop a larger IoT platform, serving as a study resource, and provides a data foundation for AI enthusiasts for model training or analysis. It reduces manual reporting for each station via a centralized platform, simplifying management and maintenance, and improves data reliability. Monthly costs are $0.66 USD per the AWS Pricing Calculator, with a 12-month total of $7.92 USD. All IoT equipment costs are covered by the existing weather station setup, eliminating additional development expenses. The break-even period of 6-12 months is achieved through significant time savings from reduced manual work.
+### 2.1. Objectives
+1. Automate scheduled S3 metadata and governance analysis via AWS Step Functions.
+2. Strictly separate age evidence (`LastModifiedDate`) from access-pattern evidence (`Storage Class Analysis` / logs) to prevent unsafe transitions.
+3. Generate evidence-backed recommendations (`evidence_refs`), risk ratings, and merged lifecycle diffs instead of overwriting existing policies.
+4. Enforce infrastructure-level safety via Read-Only IAM roles and strict JSON Schema validation on AI outputs.
 
-### 3. Solution Architecture
-The platform employs a serverless AWS architecture to manage data from 5 Raspberry Pi-based stations, scalable to 15. Data is ingested via AWS IoT Core, stored in an S3 data lake, and processed by AWS Glue Crawlers and ETL jobs to transform and load it into another S3 bucket for analysis. Lambda and API Gateway handle additional processing, while Amplify with Next.js hosts the dashboard, secured by Cognito. The architecture is detailed below:
+### 2.2. MVP Scope (In-Scope)
+- Analyze **01 sample Source Bucket** covering 3 core transition recommendations:
+  1. Bucket with no Lifecycle Configuration (`MISSING_LIFECYCLE`).
+  2. Objects `>= 128 KiB`, age `>= 30 days`, currently in `STANDARD` with low access evidence → recommend `STANDARD_IA` or `INTELLIGENT_TIERING`.
+  3. Long-term, rarely accessed archive groups after retention and Object Lock verification → recommend `GLACIER` (90-day min) or `DEEP_ARCHIVE` (180-day min).
+- Two governance checks: **Abort Incomplete Multipart Uploads** and **Noncurrent Version Policy** for versioned buckets.
+- Built-in **Inventory Freshness** check (`STALE` > 48 hours) and **Lifecycle Conflict** detection (`LIFECYCLE_CONFLICT`).
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+### 2.3. Out-of-Scope (MVP)
+- No automatic `s3:DeleteObject` or `s3:PutBucketLifecycleConfiguration` execution on production buckets.
+- No reading of S3 object contents/bodies and no ungrounded LLM pricing calculations.
+- No S3 Batch Operations, Bedrock Knowledge Bases, EKS, RDS, or OpenSearch in MVP.
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+## 3. Specific Problems to Solve
 
-### AWS Services Used
-- **AWS IoT Core**: Ingests MQTT data from 5 stations, scalable to 15.
-- **AWS Lambda**: Processes data and triggers Glue jobs (two functions).
-- **Amazon API Gateway**: Facilitates web app communication.
-- **Amazon S3**: Stores raw data in a data lake and processed outputs (two buckets).
-- **AWS Glue**: Crawlers catalog data, and ETL jobs transform and load it.
-- **AWS Amplify**: Hosts the Next.js web interface.
-- **Amazon Cognito**: Secures access for lab users.
+1. **Conflating `S3 Inventory` with Access Frequency:** Using `LastModifiedDate` alone to move objects to Glacier risks high retrieval fees and restore delays for frequently read, unmodified files.
+2. **Small Object Transition Trap (`< 128 KiB`):** Since September 2024, S3 blocks default transitions for objects under `128 KiB` because per-object transition fees and storage overhead can result in negative savings.
+3. **Destructive Replace Behavior of `PutBucketLifecycleConfiguration`:** Calling this API replaces the entire existing configuration; rules must be parsed, conflict-checked, and merged via diff.
+4. **Data Security & Prompt Injection:** Object keys and tags are untrusted inputs; granting mutation permissions to an LLM creates severe operational risk.
 
-### Component Design
-- **Edge Devices**: Raspberry Pi collects and filters sensor data, sending it to IoT Core.
-- **Data Ingestion**: AWS IoT Core receives MQTT messages from the edge devices.
-- **Data Storage**: Raw data is stored in an S3 data lake; processed data is stored in another S3 bucket.
-- **Data Processing**: AWS Glue Crawlers catalog the data, and ETL jobs transform it for analysis.
-- **Web Interface**: AWS Amplify hosts a Next.js app for real-time dashboards and analytics.
-- **User Management**: Amazon Cognito manages user access, allowing up to 5 active accounts.
+## 4. System Architecture, Data Flow & 5 AWS Well-Architected Pillars
 
-### 4. Technical Implementation
-**Implementation Phases**
-This project has two parts—setting up weather edge stations and building the weather platform—each following 4 phases:
-- Build Theory and Draw Architecture: Research Raspberry Pi setup with ESP32 sensors and design the AWS serverless architecture (1 month pre-internship)
-- Calculate Price and Check Practicality: Use AWS Pricing Calculator to estimate costs and adjust if needed (Month 1).
-- Fix Architecture for Cost or Solution Fit: Tweak the design (e.g., optimize Lambda with Next.js) to stay cost-effective and usable (Month 2).
-- Develop, Test, and Deploy: Code the Raspberry Pi setup, AWS services with CDK/SDK, and Next.js app, then test and release to production (Months 2-3).
+### 4.1. Four Security Boundaries
 
-**Technical Requirements**
-- Weather Edge Station: Sensors (temperature, humidity, rainfall, wind speed), a microcontroller (ESP32), and a Raspberry Pi as the edge device. Raspberry Pi runs Raspbian, handles Docker for filtering, and sends 1 MB/day per station via MQTT over Wi-Fi.
-- Weather Platform: Practical knowledge of AWS Amplify (hosting Next.js), Lambda (minimal use due to Next.js), AWS Glue (ETL), S3 (two buckets), IoT Core (gateway and rules), and Cognito (5 users). Use AWS CDK/SDK to code interactions (e.g., IoT Core rules to S3). Next.js reduces Lambda workload for the fullstack web app.
+![Architecture](/images/2-Proposal/architecture.png)
 
-### 5. Timeline & Milestones
-**Project Timeline**
-- Pre-Internship (Month 0): 1 month for planning and old station review.
-- Internship (Months 1-3): 3 months.
-    - Month 1: Study AWS and upgrade hardware.
-    - Month 2: Design and adjust architecture.
-    - Month 3: Implement, test, and launch.
-- Post-Launch: Up to 1 year for research.
 
-### 6. Budget Estimation
-You can find the budget estimation on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01).  
-Or you can download the [Budget Estimation File](../attachments/budget_estimation.pdf).
+Deployed in `us-east-1`, the system is isolated into 4 security boundaries:
+1. **Source Data Boundary (`SourceBucket`):** Versioning, Block Public Access, and encryption enabled; advisor has metadata/config read-only access.
+2. **Analytics Data Boundary (`InventoryBucket`, `QueryResultsBucket`):** Stores Parquet Inventory, CSV SCA exports, and Athena results with a 30-day expiration lifecycle.
+3. **Orchestration & AI Boundary (`Step Functions`, `Lambda`, `Bedrock Ergo-1.0`):** Processes only normalized summaries (`evidence-bundle.json`), guarded by `Schema Validator` and `Policy Gate`.
+4. **Human Approval Boundary (`ReportBucket`, `Amazon SNS`):** Writes reports to `ReportBucket/reports/*` and notifies operators for manual approval.
 
-### Infrastructure Costs
-- AWS Services:
-    - AWS Lambda: $0.00/month (1,000 requests, 512 MB storage).
-    - S3 Standard: $0.15/month (6 GB, 2,100 requests, 1 GB scanned).
-    - Data Transfer: $0.02/month (1 GB inbound, 1 GB outbound).
-    - AWS Amplify: $0.35/month (256 MB, 500 ms requests).
-    - Amazon API Gateway: $0.01/month (2,000 requests).
-    - AWS Glue ETL Jobs: $0.02/month (2 DPUs).
-    - AWS Glue Crawlers: $0.07/month (1 crawler).
-    - MQTT (IoT Core): $0.08/month (5 devices, 45,000 messages).
+### 4.2. Alignment with the 5 AWS Well-Architected Pillars
 
-Total: $0.7/month, $8.40/12 months
+| Pillar | Implementation in S3 Data Lifecycle Advisor |
+| :--- | :--- |
+| **1. Operational Excellence** | Infrastructure managed as code via **AWS CDK (Python)** (`StorageStack`, `IamStack`, `AnalyticsStack`, `WorkflowStack`), automated CI checks (`buildspec.yml` with `pytest`, `cdk synth`, JSON validation), and structured CloudWatch JSON logging. |
+| **2. Security** | Isolated buckets with `BlockPublicAccess.BLOCK_ALL`, `enforce_ssl=True`, and SSE-S3 encryption. **IAM Least Privilege** across 3 dedicated roles with zero destructive permissions (`DeleteObject`, `PutBucketLifecycleConfiguration` denied/omitted). Prompt injection defense via prompt isolation + JSON Schema validation. |
+| **3. Reliability** | **AWS Step Functions** with bounded `Retry` (exponential backoff) and `Catch` blocks; automatic `STALE` inventory guard (> 48h); graceful handling of `NoSuchLifecycleConfiguration`. |
+| **4. Performance Efficiency** | **Parquet** inventory format + column/predicate filtering in **Athena Workgroup** to minimize bytes scanned; serverless compute (Lambda + Step Functions) scaling on demand. |
+| **5. Cost Optimization** | Only aggregated JSON summaries are sent to **Amazon Bedrock** (`temperature=0.0`); 30-day expiration rules on `InventoryBucket` and `QueryResultsBucket`; prefix (`reports/`) and tag (`data-class=archive`) scoped Storage Class Analysis. |
 
-- Hardware: $265 one-time (Raspberry Pi 5 and sensors).
+## 5. Implementation Plan & Team Allocation (`Nov 30 – Dec 20, 2026`)
 
-### 7. Risk Assessment
-#### Risk Matrix
-- Network Outages: Medium impact, medium probability.
-- Sensor Failures: High impact, low probability.
-- Cost Overruns: Medium impact, low probability.
+| Member | Role | Core Responsibilities |
+| :--- | :--- | :--- |
+| **Trần Đào Quốc Huy** (`23110230`) | Team Lead / Cloud Architect, IaC & Proposal | `StorageStack`, `IamStack`, S3 Inventory/SCA config in `us-east-1`; draw.io `.xml` diagram; full bilingual Proposal; final FCAJ Submission. |
+| **Nguyễn Vũ Quân** (`23110294`) | Data & Analytics Engineer | `fixtures/` (CSV/Parquet/JSON), Glue Data Catalog, Athena Workgroup, SQL queries, 4 input Lambdas; Workshop Part 1 & Blog #1. |
+| **Lê Vĩnh Thụy** (`23110337`) | Backend / Rule Engine | Deterministic Rule Engine, Lifecycle Merge/Diff, `normalize_evidence` & `evaluate_rules` Lambdas, `pytest` unit tests; Workshop Part 2 & Blog #2. |
+| **Nguyễn Đình Huy** (`23110223`) | AI & Workflow Engineer | 4 JSON Schemas, Bedrock (`Ergo-1.0`) + Schema Validator, Step Functions ASL, `generate_report` & SNS; Workshop Part 3 & Blog #3. |
+| **Dương Minh Tâm** (`23110311`) | FinOps, QA & Integrator | CloudWatch Dashboard, `buildspec.yml`, Integration/Security/Failure tests, Clean-up; bilingual Workshop integration, `.md` summary & Demo video. |
 
-#### Mitigation Strategies
-- Network: Local storage on Raspberry Pi with Docker.
-- Sensors: Regular checks and spares.
-- Cost: AWS budget alerts and optimization.
+- **Timeline (3 Weeks):**
+  - *Week 1 (`Nov 30 – Dec 06, 2026`):* Repo setup, Storage/IAM deployment in `us-east-1`, JSON Schema contract lock, Fixtures & Glue/Athena.
+  - *Week 2 (`Dec 07 – Dec 13, 2026`):* Rule Engine, Bedrock Advisor, Step Functions, SNS, and Unit/Security Tests.
+  - *Week 3 (`Dec 14 – Dec 20, 2026`):* End-to-end AWS deployment, 6 Demo scenarios, Proposal/Workshop finalization, 3 Blogs, and FCAJ Submission / Portal handoff.
 
-#### Contingency Plans
-- Revert to manual methods if AWS fails.
-- Use CloudFormation for cost-related rollbacks.
+## 6. Cost Estimation (AWS Pricing Calculator) & Optimization
 
-### 8. Expected Outcomes
-#### Technical Improvements: 
-Real-time data and analytics replace manual processes.  
-Scalable to 10-15 stations.
-#### Long-term Value
-1-year data foundation for AI research.  
-Reusable for future projects.
+Operating costs are modeled using [AWS Pricing Calculator (`us-east-1`)](https://calculator.aws/#/estimate?id=01a72a395b70f2b5198ba5046a89a0dafbb3db3b) for an MVP workload (~100 scans/month):
+
+| AWS Service | Estimated MVP Usage (Monthly) | Estimated Cost (USD/mo) | Optimization Measure |
+| :--- | :--- | :---: | :--- |
+| **Amazon S3 (4 buckets)** | `10 GB` Standard + `1,000` PUT/LIST + `5,000` GET | $0.24 | 30-day expiration on Inventory & Query Results |
+| **Amazon Athena** | `100` queries × `10 MB` Parquet (`1 GB` scanned/mo) | $0.00 | Parquet format + selective `WHERE` filters |
+| **AWS Lambda** | `1,000` requests, `256 MB`, `2,000 ms` (x86) | $0.00 | Covered by AWS Free Tier (1M requests/mo) |
+| **AWS Step Functions** | `100` Standard Workflows × `12` transitions (`1,200` total) | $0.00 | Covered by AWS Free Tier (4,000 transitions/mo) |
+| **Amazon Bedrock** | Amazon Nova reference model (`~1,000` input + `500` output tokens/req)* | $0.32 | Summarized JSON payload only (no raw CSV); `temperature=0.0` |
+| **Amazon SNS** | `100` Email/Email-JSON notifications | $0.00 | First 1,000 SNS email notifications free/mo |
+| **Total Advisor Operating Cost** | **Upfront: $0.00 — 12 Months: $6.72** | **$0.56 / month** | *Negligible overhead compared to S3 storage savings across TB-scale buckets* |
+
+*\*Note: As `Ergo-1.0` was not separately listed in the AWS Pricing Calculator UI at estimate time, an equivalent Amazon Nova text model was used as the token-cost reference.*
+
+## 7. Risks & Mitigation
+
+| Risk | Severity | Mitigation Strategy |
+| :--- | :---: | :--- |
+| **Unsafe AI recommendation / accidental deletion** | High | IAM strictly forbids `DeleteObject` and `PutBucketLifecycleConfiguration`; deterministic Rule Engine gates all candidates; Human Approval required. |
+| **Prompt injection in object keys / tags** | High | System prompt separated from `UNTRUSTED EVIDENCE`; strict JSON Schema (`additionalProperties: false`); invalid outputs route to `NEEDS_REVIEW`. |
+| **Stale Inventory data (`STALE`)** | Medium | Enforce `inventory_age_hours <= 48`; stale runs route to `ReportStale` without proposing transitions. |
+| **Overwriting or conflicting Lifecycle Rules** | Medium | Read existing rules, detect ID collisions and day-threshold conflicts (`LIFECYCLE_CONFLICT`), and output merge diffs only. |
+| **S3 Inventory / SCA initial delay** | Low | Use Parquet/CSV `fixtures/` behind the same Athena/Glue interface for immediate testing and demo. |

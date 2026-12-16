@@ -6,13 +6,19 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-This section lists and summarizes the technical blogs I co-authored and posted on [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) during the internship.
+Technical blogs shared with the AWS Study Group community ([AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj)) during the internship. Each page links to its original post.
 
 ### [Blog 1 - AMAZON RDS MULTI-AZ VS. READ REPLICAS: HIGH AVAILABILITY VS. READ SCALING](3.1-blog1/)
-An architectural comparison of Amazon RDS Multi-AZ Deployments and Read Replicas, clarifying their replication mechanisms, failover behavior, query routing, backup offloading, hybrid production patterns, and cost trade-offs so teams do not choose the wrong setup.
+An architectural comparison of Amazon RDS Multi-AZ Deployments and Read Replicas, clarifying their replication mechanisms, failover behavior, query routing, and cost trade-offs so teams do not choose the wrong setup.
+
+*Author: Lê Vĩnh Thụy*
 
 ### [Blog 2 - AUTOMATIC THUMBNAIL GENERATION WITH S3 EVENT NOTIFICATIONS AND AWS LAMBDA](3.2-blog2/)
-Sharing practical experience in decoupling image resizing from the main API flow using an event-driven architecture with Amazon S3 Event Notifications and AWS Lambda, along with key lessons on infinite loops, memory sizing, native dependencies, URL key decoding, DLQs, and CloudFront delivery.
+Sharing practical experience in decoupling image resizing from the main API flow using an event-driven architecture with Amazon S3 Event Notifications and AWS Lambda, along with key lessons on infinite loops, memory sizing, and native dependencies.
+
+*Author: Nguyễn Vũ Quân*
 
 ### [Blog 3 - BUILDING A SERVERLESS WEB API WITH AWS LAMBDA, API GATEWAY, AND DYNAMODB](3.3-blog3/)
-A step-by-step guide to designing, building, and securing a Serverless Task Management REST API on AWS using Amazon API Gateway (HTTP API), AWS Lambda, and Amazon DynamoDB—covering HTTP API vs. REST API trade-offs, `Query` vs. `Scan`, cold-start mitigation, and observability.
+A step-by-step guide to designing, building, and securing a Serverless Task Management REST API on AWS using Amazon API Gateway, AWS Lambda, and Amazon DynamoDB without managing servers.
+
+*Author: Nguyễn Đình Huy*
