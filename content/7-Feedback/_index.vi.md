@@ -24,10 +24,11 @@ Tham gia chương trình **Workforce Bootcamp – First Cloud AI Journey (FCAJ)*
 
 ---
 
-### 3. Chia sẻ nhanh
+### 3. Mức độ hài lòng & Giới thiệu chương trình
 
+* **Mức độ hài lòng tổng thể:** **Rất hài lòng (4.5 / 5)** — Chương trình vượt kỳ vọng của em về chiều sâu thực hành trên AWS, tư duy bảo mật/FinOps bài bản và cơ hội tiếp cận trực tiếp các bài toán kiến trúc doanh nghiệp thực tế.
 * **Khoảnh khắc hài lòng nhất:** Khi luồng **S3 Data Lifecycle Advisor with Amazon Bedrock** chạy thông suốt trên AWS Step Functions—tự động phát hiện và nâng cấp cảnh báo Object Lock, từ chối object `< 128 KiB`, chặn prompt injection và gửi báo cáo chi tiết qua SNS mà không cần bất kỳ quyền xóa/sửa production nào.
-* **Có giới thiệu FCAJ cho bạn bè không?** **Chắc chắn có.** Rất ít chương trình thực tập sinh viên kết hợp đầy đủ giữa thực hành kiến trúc AWS bài bản, rèn kỹ năng viết tài liệu song ngữ, chia sẻ blog cộng đồng và tiếp xúc trực tiếp với các kỹ sư đầu ngành như FCAJ.
+* **Có giới thiệu chương trình cho bạn bè không? Vì sao?** **Chắc chắn có.** Rất ít chương trình thực tập sinh viên kết hợp đầy đủ giữa thực hành kiến trúc AWS bài bản, rèn kỹ năng viết tài liệu song ngữ, chia sẻ blog cộng đồng và tiếp xúc trực tiếp với các kỹ sư đầu ngành như FCAJ—giúp rút ngắn rất nhanh khoảng cách từ lý thuyết trên trường tới môi trường làm việc thực tế.
 
 ---
 

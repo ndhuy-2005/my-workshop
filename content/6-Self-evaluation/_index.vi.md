@@ -14,22 +14,22 @@ Song song với dự án chính, em đã đồng biên soạn và đăng tải *
 
 ---
 
-### 2. Bảng tự đánh giá năng lực có minh chứng (8 tiêu chí cốt lõi)
+### 2. Bảng tự đánh giá năng lực có minh chứng (8 tiêu chí)
 
-Thay vì đánh dấu chung chung, bảng dưới đây đánh giá khách quan quá trình thực tập của em theo **8 tiêu chí cốt lõi** trên **thang điểm 5** (`5.0 = Vượt kỳ vọng`, `4.0 = Tốt`, `3.5 = Khá, cần rèn thêm`), đi kèm minh chứng cụ thể:
+Bảng dưới đây tự đánh giá quá trình thực tập của em theo đúng **8 tiêu chí**, mỗi tiêu chí chọn mức **Tốt / Khá / Trung bình** đi kèm nhận xét và minh chứng cụ thể:
 
-| STT | Tiêu chí năng lực | Tự đánh giá | Minh chứng thực tế & Nhận xét |
+| STT | Tiêu chí | Mức đánh giá (`Tốt / Khá / Trung bình`) | Nhận xét & Minh chứng cụ thể |
 | :-: | :--- | :-: | :--- |
-| 1 | **Chuyên môn Cloud & Kỹ năng kỹ thuật** | **4.5 / 5** | Triển khai trọn bộ AWS CDK Python (`StorageStack`, `IamStack`, `AnalyticsStack`, `WorkflowStack`), truy vấn Glue/Athena SQL, Rule Engine Python deterministic, tích hợp Amazon Bedrock Converse, Step Functions, CloudWatch Dashboard và CI `buildspec.yml`. |
-| 2 | **Khả năng tự học & Thích nghi** | **4.5 / 5** | Hoàn thành đúng tiến độ 24 chủ đề AWS nền tảng và tiếp thu nhanh các chủ đề Level 300–400 như phòng thủ cho Agentic AI, chống prompt injection, tối ưu chi phí S3 và tự động hóa CloudOps. |
-| 3 | **Tính chủ động & Làm chủ công việc** | **4.5 / 5** | Chủ động xây dựng bộ dữ liệu mẫu `fixtures/` (CSV/Parquet/JSON) và kịch bản kiểm thử cục bộ để kiểm chứng Athena và Rule Engine ngay lập tức thay vì phải chờ 48 giờ S3 Inventory hay 30 ngày Storage Class Analysis. |
-| 4 | **Tinh thần trách nhiệm & Chất lượng bàn giao** | **4.5 / 5** | Giữ vững kỷ luật kỹ thuật: không cấp bất kỳ quyền xóa/ghi đè S3 nào, đạt 100% pass trên bộ test unit/integration/security/failure (`pytest`), và đồng bộ tài liệu song ngữ (`en`/`vi`). |
-| 5 | **Kỷ luật & Tuân thủ quy trình** | **4.0 / 5** | Duy trì nhật ký công việc (Worklog) đều đặn suốt 12 tuần, tổ chức mã nguồn theo chuẩn, kiểm tra JSON Schema trước khi tích hợp và xây dựng script Clean-up tránh phát sinh phí AWS ngoài ý muốn. |
-| 6 | **Tư duy giải quyết vấn đề & Thiết kế** | **4.0 / 5** | Tránh được các lỗi kinh điển khi tách bạch `LastModifiedDate` (tuổi object) với Storage Class Analysis (tần suất truy cập), áp dụng ngưỡng 128 KiB cho Standard-IA và đặt Rule Engine deterministic kiểm soát đầu ra AI. |
-| 7 | **Giao tiếp & Kỹ năng viết tài liệu kỹ thuật** | **4.0 / 5** | Hoàn thiện đầy đủ Proposal, Workshop Lab Guides song ngữ, 3 bài blog trên AWS Study Group và các bài thu hoạch sự kiện có sơ đồ kiến trúc và bảng phân tích trade-off rõ ràng. |
-| 8 | **Hợp tác & Tác phong chuyên nghiệp** | **4.5 / 5** | Tôn trọng hợp đồng dữ liệu (`schemas/*.json`) giữa các module, tiếp thu nghiêm túc góp ý từ mentor và tích cực trao đổi cùng đồng đội trong các buổi workshop/event. |
+| 1 | **Kiến thức chuyên môn** | **Tốt** | Nắm vững 24 chủ đề nền tảng AWS và vận dụng thực tế qua AWS CDK Python, S3, IAM Least Privilege, Glue/Athena, Amazon Bedrock, Step Functions, SNS, CloudWatch và CodeBuild. |
+| 2 | **Khả năng tự học & nghiên cứu** | **Tốt** | Tự nghiên cứu nhanh các kiến thức Level 300–400 như phòng thủ cho Agentic AI, chống prompt injection, ép structured output với Bedrock Converse API, phân tầng chi phí S3 và CloudOps doanh nghiệp. |
+| 3 | **Tính chủ động trong công việc** | **Tốt** | Chủ động hoàn thiện sớm bộ 4 JSON Schema dùng chung cho cả nhóm, tự dựng kịch bản kiểm thử thực tế (`RECOMMEND`, `ESCALATE`, `STALE`, prompt injection) và chạy xác minh end-to-end trên AWS trước hạn. |
+| 4 | **Kỷ luật & tuân thủ quy định** | **Tốt** | Duy trì nhật ký công việc (Worklog) đều đặn suốt 12 tuần, tuân thủ quy trình Git/nhánh code, giữ đúng nguyên tắc không cấp quyền destructive trên `SourceBucket` và tuân thủ Clean-up tài nguyên tránh phát sinh phí. |
+| 5 | **Kỹ năng giao tiếp** | **Khá** | Trình bày tài liệu song ngữ mạch lạc (Worklog, Lab Guide Phần 3, blog kỹ thuật và bài thu hoạch sự kiện); vẫn cần rèn thêm khả năng thuyết trình và phản biện kỹ thuật trực tiếp bằng tiếng Anh lưu loát hơn. |
+| 6 | **Làm việc nhóm (Teamwork)** | **Tốt** | Phối hợp nhịp nhàng trong nhóm **`5ChangLinhNguLam`**—thống nhất hợp đồng dữ liệu với Cloud Architect (IAM Roles), Backend/Rule Engine (`evidence-bundle` & candidate recommendations) và QA/Integrator (CloudWatch logs, demo & ghép Workshop song ngữ). |
+| 7 | **Năng lực giải quyết vấn đề** | **Tốt** | Xử lý triệt để các tình huống biên: chuyển an toàn về `NEEDS_REVIEW` khi model trả JSON lỗi hoặc gặp prompt injection, cấu hình `Retry`/`Catch` có giới hạn trên Step Functions và giải quyết chặt ràng buộc `ReportBucketPolicy` (`BedrockAdvisorRole` chỉ ghi `reports/*`). |
+| 8 | **Đóng góp cho Workshop** | **Tốt** | Đảm nhận vai trò **AI & Workflow Engineer** của dự án *S3 Data Lifecycle Advisor with Amazon Bedrock*: chốt 4 file JSON Schema (`schemas/*.json`), lập trình Bedrock Advisor (`Ergo-1.0`) chống prompt injection & Schema Validator, dựng toàn bộ AWS Step Functions State Machine, `generate_report` + SNS email và viết Workshop Lab Guide Phần 3 song ngữ. |
 
-> **Đánh giá tổng thể: 4.3 / 5 (Hoàn thành tốt)**
+> **Đánh giá tổng thể: Tốt**
 
 ---
 

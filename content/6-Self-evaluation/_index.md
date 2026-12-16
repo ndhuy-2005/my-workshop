@@ -16,20 +16,20 @@ Along the way, I also co-authored and published **3 technical blogs** on AWS Stu
 
 ### 2. Evidence-Backed Self-Evaluation (8 Core Criteria)
 
-Rather than a generic checklist, the matrix below evaluates my performance across **8 core internship competencies** on a **5-point scale** (`5.0 = Exceeds expectations`, `4.0 = Strong`, `3.5 = Solid with room to grow`), backed by concrete deliverables:
+The table below evaluates my internship performance across the **8 required criteria**, selecting **Good / Fair / Average** for each criterion along with concrete supporting evidence:
 
-| # | Competency | Self-Rating | Concrete Evidence & Reflection |
+| # | Criteria | Rating (`Good / Fair / Average`) | Specific Evidence & Self-Assessment |
 | :-: | :--- | :-: | :--- |
-| 1 | **Cloud & Technical Proficiency** | **4.5 / 5** | Designed and deployed AWS CDK Python stacks (`StorageStack`, `IamStack`, `AnalyticsStack`, `WorkflowStack`), Athena/Glue SQL queries, a deterministic Python Rule Engine, Amazon Bedrock Converse integration, Step Functions, CloudWatch dashboards, and CodeBuild CI (`buildspec.yml`). |
-| 2 | **Self-Learning & Adaptability** | **4.5 / 5** | Absorbed 24 AWS foundational topics on schedule and rapidly ramped up on Level 300–400 topics including Agentic AI guardrails, prompt-injection defense, S3 storage tiering economics, and CloudOps automation. |
-| 3 | **Initiative & Ownership** | **4.5 / 5** | Proactively built realistic CSV/Parquet `fixtures/` and local test harnesses so Athena queries and the Rule Engine could be verified immediately without waiting 48 hours for S3 Inventory or 30 days for Storage Class Analysis. |
-| 4 | **Accountability & Delivery Quality** | **4.5 / 5** | Maintained strict engineering guardrails: zero destructive S3 IAM permissions, 100% pass rate on unit/integration/security/failure tests (`pytest`), and synchronized bilingual (`en`/`vi`) deliverables. |
-| 5 | **Discipline & Process Hygiene** | **4.0 / 5** | Logged daily progress consistently across Weeks 1–12, followed clean repository organization, validated JSON schemas systematically, and enforced AWS resource clean-up scripts to avoid idle charges. |
-| 6 | **Problem-Solving & Architecture Judgment** | **4.0 / 5** | Avoided common cloud pitfalls by separating `LastModifiedDate` (age evidence) from Storage Class Analysis (access evidence), enforcing the 128 KiB Standard-IA floor, and gating AI explanations behind deterministic policy rules. |
-| 7 | **Communication & Technical Writing** | **4.0 / 5** | Produced structured bilingual documentation (Proposal, Workshop Lab Guides, 3 AWS Study Group blogs, and event summaries) with clear architecture diagrams and trade-off tables. |
-| 8 | **Collaboration & Professional Conduct** | **4.5 / 5** | Respected clear module interfaces and data contracts (`schemas/*.json`), actively incorporated mentor feedback, and engaged constructively with peers during technical events and reviews. |
+| 1 | **Professional Knowledge** | **Good** | Solid command of core AWS services across 24 foundational topics plus hands-on implementation with AWS CDK Python, S3, IAM Least Privilege, Glue/Athena, Amazon Bedrock, Step Functions, SNS, CloudWatch, and CodeBuild. |
+| 2 | **Self-Learning & Research Ability** | **Good** | Independently mastered Level 300–400 topics including Agentic AI guardrails, prompt-injection isolation, Bedrock Converse structured outputs, S3 storage tiering economics, and enterprise CloudOps patterns. |
+| 3 | **Proactiveness at Work** | **Good** | Proactively finalized the 4 shared JSON Schemas early to unblock downstream modules, built realistic test scenarios (`RECOMMEND`, `ESCALATE`, `STALE`, prompt injection), and verified end-to-end AWS executions ahead of deadlines. |
+| 4 | **Discipline & Rule Compliance** | **Good** | Maintained daily Worklogs consistently across 12 weeks, followed Git branching/PR hygiene, respected strict non-destructive IAM boundaries (`SourceBucket` read-only), and followed resource clean-up rules to avoid idle AWS costs. |
+| 5 | **Communication Skills** | **Fair** | Delivered clear bilingual documentation (Worklog, Workshop Lab Guide Part 3, technical blogs, and event summaries); continuing to improve concise live English technical presentations and Q&A delivery. |
+| 6 | **Teamwork** | **Good** | Coordinated seamlessly within team **`5ChangLinhNguLam`**—aligning data contracts with Cloud Architect (IAM roles), Backend/Rule Engine (evidence bundle & candidate outputs), and QA/Integrator (CloudWatch logs, demo scenarios, and bilingual workshop assembly). |
+| 7 | **Problem-Solving Ability** | **Good** | Designed safe fallback handling (`NEEDS_REVIEW`) for malformed LLM JSON or prompt-injection payloads, bounded `Retry`/`Catch` transitions in Step Functions, and resolved IAM bucket policy restrictions (`BedrockAdvisorRole` scoped to `ReportBucket/reports/*`). |
+| 8 | **Contribution to the Workshop** | **Good** | Served as **AI & Workflow Engineer** for *S3 Data Lifecycle Advisor with Amazon Bedrock*: authored all 4 JSON Schemas (`schemas/*.json`), built the prompt-injection-resistant Bedrock Advisor (`Ergo-1.0`) & Schema Validator, orchestrated the full AWS Step Functions workflow, implemented encrypted S3 reporting & SNS alerts, and wrote bilingual Workshop Lab Guide Part 3. |
 
-> **Overall Self-Rating: 4.3 / 5 (Strong Performance)**
+> **Overall Self-Assessment: Good**
 
 ---
 
