@@ -32,3 +32,16 @@ Trong quá trình thực tập, em đã tham gia nhiều sự kiện kỹ thuậ
 
 &emsp;**Tóm tắt:** Workshop chuyên sâu do First Cloud AI Journey (FCAJ) phối hợp cùng Đại học FPT tổ chức về vận hành CloudOps cấp doanh nghiệp (Level 300–400) trên AWS qua 4 phiên: Bảo mật Shift-Left & Release an toàn (Snyk, LaunchDarkly), Tự động hóa Build–Break–Heal & Agentic Ops (Backstage, AWS FIS, Step Functions), Mạng Multi-Account ngành ngân hàng (Transit Gateway, Inspection VPC, GWLB) và Thiết kế High Availability thực chiến (Static Stability, tinh chỉnh Health Check).
 
+---
+
+### [Event 3](4.3-Event3/)
+&emsp;**Tên sự kiện:** The Software Factory: What It Means for the Next Generation
+
+&emsp;**Thời gian:** 09:00 – 12:00, Thứ Bảy, ngày 19/12/2026
+
+&emsp;**Địa điểm:** Tầng 26, Tòa nhà Bitexco Financial Tower, số 2 đường Hải Triều, phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh
+
+&emsp;**Vai trò trong sự kiện:** Người tham dự
+
+&emsp;**Tóm tắt:** Sự kiện chuyên đề do AWS First Cloud AI Journey (FCAJ) phối hợp cùng DurrowJones tổ chức với 5 phiên chia sẻ về phát triển phần mềm dẫn dắt bởi AI, cấu trúc Software Factory (agent orchestration, context management, kiểm chứng và giám sát con người), giới hạn của Dark Factory, tư duy hệ thống & trách nhiệm kỹ thuật cho thế hệ kỹ sư mới, cùng góc nhìn thực tế từ doanh nghiệp.
+
